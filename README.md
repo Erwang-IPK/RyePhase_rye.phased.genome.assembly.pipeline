@@ -1,5 +1,5 @@
 # RyePhase_rye.phased.genome.assembly.pipeline
-1. **Haplotype-specific contig partitioning using HiFi and Hi-C data**
+1. **Haplotype-specific contig partitioning using HiFi and Hi-C/LinkPrep data**
 
 2. **Hi-C read mapping to the merged H1+H2 contig groups**
 
